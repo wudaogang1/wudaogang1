@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 212" width="1000" height="212" role="img" aria-labelledby="title">
+<title id="title">机场观察笔记 · 网络服务、线路实测与工具指南</title>
+<defs>
+ <linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#081e38"/><stop offset="1" stop-color="#104960"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0H32" fill="none" stroke="#61d5ce" stroke-opacity=".15"/></pattern>
+ <clipPath id="frame"><rect width="1000" height="212" rx="22"/></clipPath>
+ <g id="pt"><circle r="11" fill="#65edd2" fill-opacity=".18"/><circle r="5" fill="#79f5d6"/></g>
+</defs>
+<g clip-path="url(#frame)">
+ <rect width="1000" height="212" fill="url(#bg)"/>
+ <path d="M472 0H1000V212H388Z" fill="url(#grid)"/>
+ <g stroke="#9ee4e0" stroke-opacity=".22" fill="none"><circle cx="802" cy="116" r="61"/><circle cx="802" cy="116" r="100"/><circle cx="802" cy="116" r="154"/><path d="M802 0V212M600 116H980"/></g>
+ <g fill="none" stroke-width="2.5"><path d="M476 211Q672 -47 802 116Q904 8 1020 83" stroke="#68e6d0"/><path d="M520 22Q630 196 802 116T1030 192" stroke="#c0eeee" stroke-dasharray="4 8" opacity=".65"/></g>
+ <use href="#pt" x="587" y="97"/><use href="#pt" x="802" y="116"/><use href="#pt" x="942" y="58"/>
+ <g transform="translate(718 60) rotate(18)"><path fill="#ffca70" d="M30 0Q28 -4 20 -4H8L-11 -26H-17L-7 -4H-22L-29 -12H-33L-30 0L-33 12H-29L-22 4H-7L-17 26H-11L8 4H20Q28 4 30 0Z"/></g>
+ <text x="48" y="53" fill="#74e6d3" font-family="monospace" font-size="17" letter-spacing="3">WUDAOGANG1 / NETWORK NOTES</text>
+ <g font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+ <text x="45" y="122" fill="#f6fbff" font-weight="700" font-size="55" letter-spacing="4">机场观察笔记</text>
+ <text x="48" y="170" fill="#cae6ed" font-size="23" letter-spacing="2">套餐对比　·　线路实测　·　工具指南</text></g>
+</g></svg>

@@ -4,6 +4,19 @@
 
 **第一次选服务？** 先看 [机场和 VPN 的区别](https://sellvpn.net/blog/vpn-vs-airport/)。已经有订阅，可以直接查 [六款客户端的导入步骤](https://www.jc321.net/guides/import-subscription/)。
 
+## 免费节点实测 · 只测一次，能选对吗？
+
+2026 年 12 月 24 日，我把 SellVPN 免费订阅里的前 6 条线路各测了 3 轮。18 次 HTTPS 请求中，有 10 次通过。
+
+| 节点 | 第 1 轮 | 第 2 轮 | 第 3 轮 | 通过次数 |
+| :--- | ---: | ---: | ---: | ---: |
+| SS 152 | 1,437 ms | 未通过 | 未通过 | 1/3 |
+| SS 015 | 1,804 ms | 3,325 ms | 3,141 ms | 3/3 |
+
+首轮最快的 SS 152，后两轮都没通过。SS 015 首轮慢了 367 毫秒，却是**唯一三轮全过的线路**。
+
+[查看 6 条线路的完整实测](https://github.com/wudaogang1/airport-benchmark/blob/main/reports/2026-12-24-free-nodes.md) · [逐次请求记录（CSV）](https://github.com/wudaogang1/airport-benchmark/blob/main/data/https_trials.csv) · [机场测速数据库](https://github.com/wudaogang1/airport-benchmark)
+
 ## 从你遇到的问题开始
 
 | 想解决什么问题 | 去哪里查 |

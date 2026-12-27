@@ -4,6 +4,12 @@
 
 **第一次选服务？** 先看 [机场和 VPN 的区别](https://sellvpn.net/blog/vpn-vs-airport/)。已经有订阅，可以直接查 [六款客户端的导入步骤](https://www.jc321.net/guides/import-subscription/)。
 
+## 免费订阅的日期变了，昨天的链接还能用吗？
+
+[SellVPN 免费订阅](https://sellvpn.net/free/) 的链接每天北京时间零点换日期，节点却可能还是昨晚那一批。**用链接导入的，刷新原订阅就行。** 用本地文件导入的，需要重新下载才能拿到新版。
+
+[阅读全文 · 在 FlClash 里怎么确认节点有没有更新](https://github.com/wudaogang1/wudaogang1/blob/main/notes/sellvpn-subscription-date.md)
+
 ## 免费节点实测 · 只测一次，能选对吗？
 
 2026 年 12 月 24 日，我把 SellVPN 免费订阅里的前 6 条线路各测了 3 轮。18 次 HTTPS 请求中，有 10 次通过。

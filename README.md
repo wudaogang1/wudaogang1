@@ -4,6 +4,12 @@
 
 **第一次选服务？** 先看 [机场和 VPN 的区别](https://sellvpn.net/blog/vpn-vs-airport/)。已经有订阅，可以直接查 [六款客户端的导入步骤](https://www.jc321.net/guides/import-subscription/)。
 
+## FlClash 的蓝勾已经移到 B，网页也跟着换线了吗？
+
+在「节点选择」里选了 B，视频网站却可能还在用「流媒体」组里的 A。要确认刚打开的网页走了哪条线路，先找它新建的那条连接。
+
+[看三张图，跟着查一次](https://github.com/wudaogang1/wudaogang1/blob/main/notes/flclash-connection-check.md) · [SellVPN 桌面版操作图解](https://sellvpn.net/blog/flclash/#verify)
+
 ## 免费订阅的日期变了，昨天的链接还能用吗？
 
 [SellVPN 免费订阅](https://sellvpn.net/free/) 的链接每天北京时间零点换日期，节点却可能还是昨晚那一批。**用链接导入的，刷新原订阅就行。** 用本地文件导入的，需要重新下载才能拿到新版。

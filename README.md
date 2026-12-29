@@ -4,6 +4,12 @@
 
 **第一次选服务？** 先看 [机场和 VPN 的区别](https://sellvpn.net/blog/vpn-vs-airport/)。已经有订阅，可以直接查 [六款客户端的导入步骤](https://www.jc321.net/guides/import-subscription/)。
 
+## Clash Verge 订阅更新失败，为什么旧节点还能用？
+
+日志里写着「直接更新失败」，昨天的节点却还能连。先别删订阅卡片，往下看看同一次更新的重试结果。
+
+[对照两段日志，复制反馈模板](https://github.com/wudaogang1/wudaogang1/blob/main/notes/clash-verge-subscription-update.md) · [SellVPN · 按报错排查订阅更新失败](https://sellvpn.net/blog/clash-verge/?utm_source=github&utm_medium=referral&utm_campaign=verge_update&utm_content=profile#subscription-update-failed)
+
 ## FlClash 的蓝勾已经移到 B，网页也跟着换线了吗？
 
 在「节点选择」里选了 B，视频网站却可能还在用「流媒体」组里的 A。要确认刚打开的网页走了哪条线路，先找它新建的那条连接。

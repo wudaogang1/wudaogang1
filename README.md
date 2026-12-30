@@ -4,6 +4,12 @@
 
 **第一次选服务？** 先看 [机场和 VPN 的区别](https://sellvpn.net/blog/vpn-vs-airport/)。已经有订阅，可以直接查 [六款客户端的导入步骤](https://www.jc321.net/guides/import-subscription/)。
 
+## 老牌机场开了几年？秒秒云是 5 月 5 日还是 12 日开业？
+
+核对 40 家机场的开业时间时，我在秒秒云的同一个频道里找到了两个日期，相差整整 7 天。填表时该选哪一个？
+
+[看三条公告和两次页面复查](https://github.com/wudaogang1/wudaogang1/blob/main/notes/airport-opening-date.md) · [SellVPN · 购买前先核对这 8 项](https://sellvpn.net/posts/airport-risk-checklist-2026/?utm_source=github&utm_medium=referral&utm_campaign=airport_history&utm_content=profile#%E8%B4%AD%E4%B9%B0%E5%89%8D%E5%85%88%E7%9C%8B%E8%BF%99-8-%E9%A1%B9)
+
 ## Clash Verge 订阅更新失败，为什么旧节点还能用？
 
 日志里写着「直接更新失败」，昨天的节点却还能连。先别删订阅卡片，往下看看同一次更新的重试结果。

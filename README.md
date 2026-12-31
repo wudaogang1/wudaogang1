@@ -4,6 +4,12 @@
 
 **第一次选服务？** 先看 [机场和 VPN 的区别](https://sellvpn.net/blog/vpn-vs-airport/)。已经有订阅，可以直接查 [六款客户端的导入步骤](https://www.jc321.net/guides/import-subscription/)。
 
+## 20 GB 流量包，为什么传了 8 GB 就用完了？
+
+假设先用 1 倍线路传 5 GB，再用 5 倍线路传 3 GB。后一段只占传输量的 37.5%，却扣掉了整个流量包的 75%。
+
+[看两笔用量怎么算，复制试算表](https://github.com/wudaogang1/wudaogang1/blob/main/notes/traffic-multiplier.md) · [SellVPN · 按用量选月付或流量包](https://sellvpn.net/posts/vpn-airport-ranking-2027/?utm_source=github&utm_medium=referral&utm_campaign=traffic_multiplier&utm_content=profile#choose)
+
 ## 老牌机场开了几年？秒秒云是 5 月 5 日还是 12 日开业？
 
 核对 40 家机场的开业时间时，我在秒秒云的同一个频道里找到了两个日期，相差整整 7 天。填表时该选哪一个？

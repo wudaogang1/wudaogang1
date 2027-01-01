@@ -4,6 +4,12 @@
 
 **第一次选服务？** 先看 [机场和 VPN 的区别](https://sellvpn.net/blog/vpn-vs-airport/)。已经有订阅，可以直接查 [六款客户端的导入步骤](https://www.jc321.net/guides/import-subscription/)。
 
+## 月付 10 元以内，三台设备同时用 Clash，能选哪几家？
+
+2027 年元旦，我把手机、平板和电脑都算上，从 40 家机场的参考套餐里筛出了 **4 档**。如果平板和电脑轮流用，最多两台同时在线，就能多选 3 档。
+
+[看 4 档对照和 14 档筛选明细](https://github.com/wudaogang1/wudaogang1/blob/main/notes/clash-three-devices.md) · [SellVPN · 月付 10 元以内的 Clash 套餐](https://sellvpn.net/posts/vpn-airport-ranking-2027/?budget=under10&client=clash&utm_source=github&utm_medium=referral&utm_campaign=three_devices&utm_content=profile#plans)
+
 ## 20 GB 流量包，为什么传了 8 GB 就用完了？
 
 假设先用 1 倍线路传 5 GB，再用 5 倍线路传 3 GB。后一段只占传输量的 37.5%，却扣掉了整个流量包的 75%。
